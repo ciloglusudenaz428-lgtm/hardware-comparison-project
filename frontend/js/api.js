@@ -1,8 +1,12 @@
-// Backend adresi. Backend baska bir adreste calisiyorsa burayi degistirin.
-// Frontend ayri calisiyorsa (localhost:8000 veya dosyadan) backend localhost:5000'de.
-// Sunucuda backend frontend'i kendisi yayinladigi icin ayni adres kullanilir.
-const API_URL =
-  location.protocol === "file:" || (location.port && location.port !== "5000")
+// Backend adresi.
+// - GitHub Pages'te (github.io) calisirken backend Render'da.
+//   Render servisinin adresi farkliysa sadece RENDER_URL satirini degistirin.
+// - Frontend yerelde ayri calisiyorsa (localhost:8000 veya dosyadan) backend localhost:5000'de.
+// - Backend frontend'i kendisi yayinliyorsa (localhost:5000, PythonAnywhere) ayni adres kullanilir.
+const RENDER_URL = "https://hardware-comparison-project.onrender.com";
+const API_URL = location.hostname.endsWith("github.io")
+  ? RENDER_URL
+  : location.protocol === "file:" || (location.port && location.port !== "5000")
     ? "http://localhost:5000"
     : "";
 

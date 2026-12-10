@@ -1,0 +1,9 @@
+# Render Blueprint: backend'i (Flask API) ucretsiz web servisi olarak kurar.
+services:
+  - type: web
+    name: hardware-comparison-project
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r ../requirements.txt
+    startCommand: gunicorn app:app

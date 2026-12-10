@@ -96,3 +96,13 @@ olduğu `backend/kategoriler.py` dosyasında tanımlıdır. Karşılaştırmada 
 - Site işlemcilerin çoğunda çekirdek/thread sayısı ve soket bilgisini yazmıyor; bunlar model numarasından
   (üretici verilerine göre) `scraper/ayristirici.py` içindeki tablolarla tamamlanır.
 - Ürün bilgileri ve resimleri compstore.az'a aittir; proje eğitim amaçlıdır.
+
+## İnternette yayınlama (GitHub Pages + Render)
+
+- **Frontend → GitHub Pages:** `.github/workflows/pages.yml`, `main` dalına her gönderimde `frontend/` klasörünü yayınlar.
+  Bir kereliğine: repo **Settings → Pages → Source: GitHub Actions** seçilmeli.
+  Adres: `https://<kullanici>.github.io/hardware-comparison-project/`
+- **Backend → Render:** `render.yaml` ile kurulur (Render'da **New → Blueprint**, bu repoyu seç).
+  Servis adresi `frontend/js/api.js` içindeki `RENDER_URL` ile aynı olmalı.
+- Render ücretsiz planında sunucu boşta kalınca uyur (ilk açılış ~1 dk sürer) ve disk kalıcı değildir:
+  sitede eklenen/silinen ürünler sunucu yeniden başlayınca ilk hâline döner.
