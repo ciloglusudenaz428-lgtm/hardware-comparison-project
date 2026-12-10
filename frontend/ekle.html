@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ürün Ekle – Donanım Karşılaştır</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="gnav"><div class="in"><span class="logo">Donanım Karşılaştır</span><a href="index.html" data-p="index">Karşılaştır</a><a href="urunler.html" data-p="urunler">Ürünler</a><a href="ekle.html" class="on">Ürün Ekle</a><a href="sil.html" data-p="sil">Ürün Sil</a></div></nav>
+<main class="wrap">
+<section class="hero"><h1>Ürün ekle</h1><p>Kategoriyi seç, özellikleri doldur. Ürün veritabanına kaydedilir ve karşılaştırmada görünür.</p></section>
+<div class="panel"><div class="center" style="margin-bottom:24px"><div class="seg" id="kategoriler"></div></div>
+<form id="urunFormu"><div class="form" id="alanlar"></div><div class="actions"><button class="btn pri" type="submit">Kaydet</button><a href="urunler.html">Ürün listesine dön</a></div><div class="msg" id="mesaj"></div></form></div>
+</main>
+<script src="js/api.js"></script>
+<script src="js/ekle.js"></script>
+</body>
+</html>

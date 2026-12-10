@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ürünler – Donanım Karşılaştır</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="gnav"><div class="in"><span class="logo">Donanım Karşılaştır</span><a href="index.html" data-p="index">Karşılaştır</a><a href="urunler.html" class="on">Ürünler</a><a href="ekle.html" data-p="ekle">Ürün Ekle</a><a href="sil.html" data-p="sil">Ürün Sil</a></div></nav>
+<main class="wrap">
+<section class="hero"><h1>Ürünler</h1><p id="altbaslik">Veritabanındaki tüm ürünler.</p></section>
+<div class="toolbar"><div class="seg" id="kategoriler"></div><input class="inp" id="ara" placeholder="Ürün ara…"></div>
+<div class="grid" id="liste"></div>
+</main>
+<script src="js/api.js"></script>
+<script src="js/urunler.js"></script>
+</body>
+</html>
